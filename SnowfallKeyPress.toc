@@ -1,0 +1,6 @@
+## Interface: 110007
+## Title: SnowfallKeyPress
+## Notes: Modify key bindings to trigger on key press instead of release
+## Author: EnjoyMyGripz
+## SavedVariables: SnowfallKeyPressSettings
+SnowfallKeyPress.lua
